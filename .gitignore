@@ -1,0 +1,13 @@
+﻿# Data & model berat (kecuali split CSV kecil)
+data/*
+!data/clean_splits.csv
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# Python & uv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
